@@ -192,17 +192,17 @@ importers:
         specifier: 26.6.5
         version: 26.6.5
       '@zenstackhq/client-helpers':
-        specifier: 3.10.3
-        version: 3.10.3(zod@4.1.12)
+        specifier: 3.10.5
+        version: 3.10.5(zod@4.1.12)
       '@zenstackhq/common-helpers':
-        specifier: 3.10.3
-        version: 3.10.3
+        specifier: 3.10.5
+        version: 3.10.5
       '@zenstackhq/orm':
-        specifier: 3.10.3
-        version: 3.10.3(zod@4.1.12)
+        specifier: 3.10.5
+        version: 3.10.5(zod@4.1.12)
       '@zenstackhq/schema':
-        specifier: 3.10.3
-        version: 3.10.3
+        specifier: 3.10.5
+        version: 3.10.5
       eslint:
         specifier: 10.16.0
         version: 10.16.0
@@ -1001,14 +1001,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@zenstackhq/client-helpers@3.10.3':
-    resolution: {integrity: sha512-wViKkXXp69stoHmER6XGipdRl+02gFdBOuG0QTwYKGkZ+k1I7lq46mpMaTaFrJuyL5As0+NQmEGG/Gv3XzMVYw==}
+  '@zenstackhq/client-helpers@3.10.5':
+    resolution: {integrity: sha512-IQioB4p0KE+8Tkd0t/s82ShHrx8FW8OHyRgFVf2vEp6i7oSQImdm+R9pBpQBwoECTEv6JXoOZVeCxYyFWGbu4A==}
 
-  '@zenstackhq/common-helpers@3.10.3':
-    resolution: {integrity: sha512-9l4TFIBXMtcfmFo6Op1yhClSm05bf/ajTEGaeFLNy/F8xaaI+s22QB28D0/qgv2KuIQWtBhI2aZUQV8GR37/uw==}
+  '@zenstackhq/common-helpers@3.10.5':
+    resolution: {integrity: sha512-WWQM+JGyXTiw7QhEjpqu4ZjZBPgi2PmVVZw+n0vfQ4EmmlDyoAVXWZHZkadDjrh4xcpVP+mdLD17fhguVkqQ0g==}
 
-  '@zenstackhq/orm@3.10.3':
-    resolution: {integrity: sha512-Og7cCr7q6KBm7skV/MbYXII3NG+kuUWnZQc8ckOXrERcc+9yhX1a8uWz5HGYwNIxXhKgwc1E1vTHT5FlvQZJBQ==}
+  '@zenstackhq/orm@3.10.5':
+    resolution: {integrity: sha512-9Amv9cntKRP3Lc5LYoOQeI+q1I8w3zHpdcHUaoMsf6IiSDjg3/Lx7wrGWTNQn+OWbQ0jIHb0BrUIAGU9eT7/OQ==}
     engines: {node: '>=22'}
     peerDependencies:
       better-sqlite3: ^12.5.0
@@ -1026,11 +1026,11 @@ packages:
       sql.js:
         optional: true
 
-  '@zenstackhq/schema@3.10.3':
-    resolution: {integrity: sha512-2iMG2FkTt1AzYQzXfyMQMUeTeonLTg6JMeIHF9m8H7bvVkCfwNebqmzfIoy9V2BDf8sv7hwUuBL2/Xrfv7pqCQ==}
+  '@zenstackhq/schema@3.10.5':
+    resolution: {integrity: sha512-I96Je6orob3nopK5OSaGhKQpHznHA3cj37UG83RI30tRrtGiEqXtGdcUjoqgwCoYRFU61KOYGBifHe8JpM6DIA==}
 
-  '@zenstackhq/zod@3.10.3':
-    resolution: {integrity: sha512-4EmbHqW1//w+kPLTAdLfFSXTr8qCZhZCgZEDwYvfCk5ojzIfc3OIebC1ZMNUO27UILPAdFUnew+zBnNGUoyDjA==}
+  '@zenstackhq/zod@3.10.5':
+    resolution: {integrity: sha512-JaAfc5evqfWnXyB5R1c9Mtl+epZW79AewSvPEv+njEUeLYKXSTEjNI4nehlAGVZVXwy9RzTvTa7MXTMOWYI1YQ==}
     peerDependencies:
       zod: ^4.0.0
 
@@ -1129,6 +1129,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2333,11 +2334,11 @@ snapshots:
   '@yuku-toolchain/win32-x64@0.27.0':
     optional: true
 
-  '@zenstackhq/client-helpers@3.10.3(zod@4.1.12)':
+  '@zenstackhq/client-helpers@3.10.5(zod@4.1.12)':
     dependencies:
-      '@zenstackhq/common-helpers': 3.10.3
-      '@zenstackhq/orm': 3.10.3(zod@4.1.12)
-      '@zenstackhq/schema': 3.10.3
+      '@zenstackhq/common-helpers': 3.10.5
+      '@zenstackhq/orm': 3.10.5(zod@4.1.12)
+      '@zenstackhq/schema': 3.10.5
       decimal.js: 10.6.0
       superjson: 2.2.6
     transitivePeerDependencies:
@@ -2347,14 +2348,14 @@ snapshots:
       - sql.js
       - zod
 
-  '@zenstackhq/common-helpers@3.10.3': {}
+  '@zenstackhq/common-helpers@3.10.5': {}
 
-  '@zenstackhq/orm@3.10.3(zod@4.1.12)':
+  '@zenstackhq/orm@3.10.5(zod@4.1.12)':
     dependencies:
       '@paralleldrive/cuid2': 2.3.1
-      '@zenstackhq/common-helpers': 3.10.3
-      '@zenstackhq/schema': 3.10.3
-      '@zenstackhq/zod': 3.10.3(zod@4.1.12)
+      '@zenstackhq/common-helpers': 3.10.5
+      '@zenstackhq/schema': 3.10.5
+      '@zenstackhq/zod': 3.10.5(zod@4.1.12)
       cuid: 3.0.0
       decimal.js: 10.6.0
       json-stable-stringify: 1.3.0
@@ -2368,13 +2369,13 @@ snapshots:
       zod: 4.1.12
       zod-validation-error: 4.0.2(zod@4.1.12)
 
-  '@zenstackhq/schema@3.10.3':
+  '@zenstackhq/schema@3.10.5':
     dependencies:
       decimal.js: 10.6.0
 
-  '@zenstackhq/zod@3.10.3(zod@4.1.12)':
+  '@zenstackhq/zod@3.10.5(zod@4.1.12)':
     dependencies:
-      '@zenstackhq/schema': 3.10.3
+      '@zenstackhq/schema': 3.10.5
       decimal.js: 10.6.0
       zod: 4.1.12
 
