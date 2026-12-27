@@ -53,7 +53,7 @@
     "prepack": "pnpm run build"
   },
   "devDependencies": {
-    "@pinia/colada": "1.4.9",
+    "@pinia/colada": "2.0.4",
     "@types/node": "26.6.5",
     "@zenstackhq/client-helpers": "3.10.5",
     "@zenstackhq/common-helpers": "3.10.5",
