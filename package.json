@@ -60,7 +60,7 @@
     "@zenstackhq/orm": "3.10.5",
     "@zenstackhq/schema": "3.10.5",
     "eslint": "10.17.0",
-    "eslint-config-prettier": "10.2.0",
+    "eslint-config-prettier": "10.3.0",
     "eslint-plugin-prettier": "5.5.7",
     "happy-dom": "21.0.4",
     "pinia": "4.1.1",
